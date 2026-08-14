@@ -46,9 +46,9 @@ Nook stores its workspace in browser/device `localStorage` through persisted Zus
 - `nook-today` stores the daily focus, tasks, and projects.
 - `nook-auth` stores local account records and the active session.
 
-This means the app does not require a backend connection while it is in use. Clearing browser or app storage removes the local workspace, and data does not sync between devices.
+Nook is intentionally designed for personal, local-first use. Workspace, account, and session data remain on the device, so no backend or cloud connection is required. Clearing browser or app storage removes local data, and data does not sync between devices.
 
-> **Authentication note:** signup and login are local UI gates, not secure server-side authentication. Accounts and a simple local password hash are stored on the device, so this is not appropriate for protecting sensitive data or providing multi-user isolation.
+> **Personal use:** Nook is designed for an individual workspace rather than multi-user or cloud-based authentication.
 
 ## Run locally
 
